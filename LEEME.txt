@@ -1,0 +1,4 @@
+Portafolio de Mariana González Zozaya
+1. Sube TODA la carpeta (index.html, style.css, app.js, i18n.js, img/, vid/) a Netlify Drop (app.netlify.com/drop) o a tu hosting.
+2. Abre index.html desde el hosting (no con doble clic) para que los videos y el idioma funcionen.
+Idioma: botón ES | EN arriba a la derecha.
